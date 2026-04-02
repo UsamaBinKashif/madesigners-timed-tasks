@@ -1,0 +1,7 @@
+{
+  "name": "q5-express-crud",
+  "private": true,
+  "dependencies": {
+    "express": "^4.21.0"
+  }
+}
